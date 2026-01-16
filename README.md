@@ -1,1 +1,1 @@
-(images/img.png)
+![Project Image](images/img.png)
